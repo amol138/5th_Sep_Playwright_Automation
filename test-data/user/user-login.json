@@ -1,0 +1,15 @@
+{
+  "messages": {
+    "usernameRequired": "Username is required",
+    "passwordRequired": "Password is required",
+    "serverError": "Unable to process your request. Please try again later.",
+    "applicationServerError": "Internal server error. Please try again later.",
+    "invalidCredentials": "Invalid Username or password.",
+    "applicationInvalidCredentials": "Invalid username or password.",
+    "invalidUsernameFormat": "Invalid username format."
+  },
+  "invalidUsername": "invalid-user",
+  "invalidPassword": "incorrect-password",
+  "validFormatPrefixes": ["user", "username"],
+  "customerSeparator": "@"
+}
