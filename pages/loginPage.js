@@ -18,4 +18,4 @@ export class LoginPage {
     await this.loginButton.click();
   }
 }
-console.log('LoginPage class loaded successfully.');
+console.log('LoginPage class loaded.');
